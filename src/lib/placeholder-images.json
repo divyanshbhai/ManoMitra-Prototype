@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "astronaut-avatar",
+      "description": "An avatar for the astronaut user profile.",
+      "imageUrl": "https://images.unsplash.com/photo-1656381428168-0b782534259e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhc3Ryb25hdXQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkxNDE5Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "astronaut portrait"
+    },
+    {
+      "id": "mental-health-resource",
+      "description": "Image for the mental resilience resource card.",
+      "imageUrl": "https://images.unsplash.com/photo-1670066753011-aede5c0c9460?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzZXJlbmUlMjBnYWxheHl8ZW58MHx8fHwxNzU5MTU3NzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serene galaxy"
+    },
+    {
+      "id": "physical-exercise-resource",
+      "description": "Image for the microgravity exercise resource card.",
+      "imageUrl": "https://images.unsplash.com/photo-1583607252860-1df58a1b8c1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhc3Ryb25hdXQlMjBleGVyY2lzaW5nfGVufDB8fHx8MTc1OTE1Nzc2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "astronaut exercising"
+    },
+    {
+      "id": "nutrition-guide-resource",
+      "description": "Image for the nutrition guide resource card.",
+      "imageUrl": "https://images.unsplash.com/photo-1726241966213-3eb9a93722f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFjZSUyMGZvb2R8ZW58MHx8fHwxNzU5MTQ1Mjc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space food"
+    }
+  ]
+}
